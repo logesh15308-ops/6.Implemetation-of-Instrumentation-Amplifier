@@ -32,16 +32,19 @@ The output of Instumentation amplifier is given by
 7.	The output voltage is obtained in the Multimeter and the input and output voltage waveforms are plotted in a graph sheet.
 
 
-  **CIRCUIT DIAGRAM**
+  **CIRCUIT DIAGRAM,**TABULATION:****
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/137bee15-9401-4bfa-905e-f9c5a428bb3a" />
 
 
   **MODEL GRAPH:**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/60ed49af-99a4-417a-86cb-75807cc5da1e" />
 
+**graph**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e4a86f11-3036-4adc-b5df-2577fdbf993a" />
 
-  **TABULATION:**
+  
  
 
-**MODEL CALCULATION:**
 
 
 
