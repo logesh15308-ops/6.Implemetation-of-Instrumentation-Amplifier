@@ -3,6 +3,7 @@
 To implement Instrumentation-Amplifier-using-Op-amp
 
 **APPARATUS REQUIRED:**
+```
 S.No	Name of the Apparatus	Range	Quantity
 1.	Function Generator	3 MHz	1
 2.	DSO	30 MHz	1
@@ -11,7 +12,7 @@ S.No	Name of the Apparatus	Range	Quantity
 5.	Bread Board		1
 6.	Resistors	1K,10K,2.2K	1,4,2
 7.	Connecting wires and probes	As required	
-
+```
 **THEORY:**
 
 An instrumentation amplifier is the intermediate stage of a instrumentation system. The signal source of the instrumentation amplifier is the output of the transducer. Many transducers output do not have the ability or sufficient strength to drive the next following stages. Therefore, instrumentation amplifiers are used to amplify the low-level output signal of the transducer so that it can drive the following stages such as indicator or displays.
@@ -32,19 +33,23 @@ The output of Instumentation amplifier is given by
 7.	The output voltage is obtained in the Multimeter and the input and output voltage waveforms are plotted in a graph sheet.
 
 
-  **CIRCUIT DIAGRAM,**TABULATION:****
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/137bee15-9401-4bfa-905e-f9c5a428bb3a" />
+  **CIRCUIT DIAGRAM**
+<img width="1599" height="1039" alt="image" src="https://github.com/user-attachments/assets/40d0abb0-91a2-4783-b345-9b692364f9dc" />
 
 
   **MODEL GRAPH:**
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/60ed49af-99a4-417a-86cb-75807cc5da1e" />
+<img width="1475" height="1080" alt="image" src="https://github.com/user-attachments/assets/4e87a6b9-3236-4335-bc23-ec237659b767" />
 
-**graph**
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e4a86f11-3036-4adc-b5df-2577fdbf993a" />
 
-  
- 
+  **TABULATION:**
+ <img width="1566" height="1080" alt="image" src="https://github.com/user-attachments/assets/6498a9ec-67ac-4025-8c22-e8423606a73a" />
 
+
+**MODEL CALCULATION:**
+<img width="1457" height="301" alt="image" src="https://github.com/user-attachments/assets/9d395a84-feba-485c-ae36-52098ecfe3ce" />
+
+**GRAPH:**
+<img width="1296" height="1600" alt="image" src="https://github.com/user-attachments/assets/1e3a8d34-24a0-4297-8315-e48ee61e97bc" />
 
 
 
